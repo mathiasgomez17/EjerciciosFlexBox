@@ -1,0 +1,9 @@
+.contenedor{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height: 400px;
+    width: 400px;
+    background-color: blue;
+    color: white;
+}

@@ -1,0 +1,39 @@
+.html, body {
+    margin: 0px;
+    padding: 10px;
+    margin-top: 75px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, black, black);
+}
+
+.chat{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.msg {
+  max-width: 70%;
+  padding: 10px;
+  border-radius: 35px; 
+  align-self: flex-start;
+}
+
+.msg.ajeno {
+  border-bottom-left-radius: 5px;
+  background: linear-gradient(to right, rgb(46, 43, 43), rgb(54, 49, 49));
+  color: white; 
+}
+
+.msg.propio {
+  border-bottom-right-radius: 5px; 
+  background: linear-gradient(to right, blue 10%, rgb(165, 39, 165) 80%);
+  align-self: flex-end;
+  color: white;
+}
+
+/*comento esto asi para vos profe, porque preferi agregar 
+algunos mensajes mas y hacerlo mas a un estilo mas instagram
+todo lo que hay en el codigo, yo lo busque y tambien me ayude
+un poco con ia, simplemente lo busque y estudie un poquito,
+luego lo agregue al codigo para que sea mas lindo visualmente*/

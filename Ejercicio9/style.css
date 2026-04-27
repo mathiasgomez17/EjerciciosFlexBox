@@ -1,0 +1,11 @@
+.contenedor{
+    display:flex;
+    width: 600px;
+    flex-wrap: wrap;
+    background-color: lightgreen;
+}
+
+.caja{
+    width: 150px;
+    height: 100px;
+}
